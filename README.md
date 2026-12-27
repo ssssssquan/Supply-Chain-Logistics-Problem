@@ -166,20 +166,14 @@
 ```text
 Supply-Chain-Logistics-Problem/
 ├── README.md
-├── sql/
-│   ├── 01_data_explore.sql
-│   ├── 02_quality_check.sql
-│   ├── 03_cost_calc.sql
-│   ├── 04_bottleneck_analysis.sql
-│   └── 05_reallocation_scenario.sql
-├── docs/
-│   ├── metrics_definition.md
-│   ├── data_dictionary.md
-│   └── quality_report.md
-├── dashboard/
-│   └── wps_dashboard.png
-└── report/
-    └── business_analysis_report.md
+├── supply_chain_analysis.sql
+├── OrderList.csv
+├── FreightRates.csv
+├── PlantPorts.csv
+├── ProductsPerPlant.csv
+├── VmiCustomers.csv
+├── WhCapacities.csv
+└── WhCosts.csv
 ```
 
 ---
